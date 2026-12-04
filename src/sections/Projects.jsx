@@ -18,10 +18,19 @@ export const Projects = () => {
     {
         title: t("projectTitle2"),
         description: t("projectDesc2"),
+        image: "/projects/arca.png",
+        tags: ["Kotlin", "Kotlin Multiplatform", "Android", "Java", "PostgreSQL", "Railway", "TrueLayer"],
+        link: "https://arcasmartfinance.com",
+        github: "https://github.com/feifei1002/smart-finance-app",
+    },
+
+    {
+        title: t("projectTitle3"),
+        description: t("projectDesc3"),
         image: "/projects/jfrack.png",
         tags: ["Java", "HTML", "CSS", "Spring Boot", "Microsoft Azure Cloud"],
         link: "https://www.jfrack.com",
-        github: "https://github.com/feifei1002/chatbot-intranet",
+        github: "https://github.com/feifei1002/JF_website",
     },
 ]
 

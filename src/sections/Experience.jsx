@@ -6,34 +6,42 @@ export const Experience = () => {
 
     const experiences = [
     {
-        period: "2021.10 - 2024.07",
+        period: "2026.06 - Current",
         role: t("role1"),
-        company: "technocamps",
+        company: "ARCA",
         description: t("description1"),
+        technologies: ["Kotlin Multiplatform", "PostgreSQL", "Android", "Java",, "TrueLayer"],
+        current: true
+    },
+    {
+        period: "2021.10 - 2024.07",
+        role: t("role2"),
+        company: "technocamps",
+        description: t("description2"),
         technologies: ["Lego Spike", "Microbit", "HTML", "CSS"],
         current: false
     },
     {
         period: "2023.09 - 2024.06",
-        role: t("role2"),
+        role: t("role3"),
         company: "Cardiff University Students Union",
-        description: t("description2"),
+        description: t("description3"),
         technologies: [],
         current: false
     },
     {
         period: "2023.07 - 2023.08",
-        role: t("role3"),
+        role: t("role4"),
         company: "J&F Industries International Co., Ltd",
-        description: t("description3"),
+        description: t("description4"),
         technologies: ["Java", "HTML", "CSS", "Spring Boot", "Microsoft Azure Cloud"],
         current: false
     },
     {
         period: "2022.09 - 2023.06",
-        role: t("role4"),
+        role: t("role5"),
         company: "Cardiff University",
-        description: t("description4"),
+        description: t("description5"),
         technologies: [],
         current: false
     },

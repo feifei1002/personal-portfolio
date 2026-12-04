@@ -41,23 +41,6 @@ export const About = () => {
                             {t("aboutMe")}
                         </span>
                     </div>
-
-                    <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-                        {t("aboutTitle1")}
-                        <span className="font-serif italic font-normal text-white">
-                            {" "}
-                            {t("aboutTitle2")}
-                        </span>
-                            
-
-                    </h2>
-
-                    {/* <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
-                        <p>
-                            I'm a fresh graduate from King's College London 
-                            with a Master degree in Advanced Software Engineering.
-                        </p>
-                    </div> */}
                 </div>
 
                 {/* Highlights */}
