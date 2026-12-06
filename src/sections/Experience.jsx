@@ -6,7 +6,7 @@ export const Experience = () => {
 
     const experiences = [
     {
-        period: "2026.06 - Current",
+        period: "2026.06 - Present",
         role: t("role1"),
         company: "ARCA",
         description: t("description1"),

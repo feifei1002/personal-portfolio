@@ -9,19 +9,19 @@ export const Projects = () => {
     {
         title: t("projectTitle1"),
         description: t("projectDesc1"),
-        image: "/projects/chatbot.png",
-        tags: ["JavaScript", "Python", "Nuxt 3", "TailwindCSS", "TypeScript", "Vue", "Qdrant", "Deepgram", "OpenAI", "TogetherAI", "AnthropicAI"],
-        link: "https://cu-chatbot.kavin.rocks",
-        github: "https://github.com/feifei1002/chatbot-intranet",
+        image: "/projects/arca.png",
+        tags: ["Kotlin", "Kotlin Multiplatform", "Android", "Java", "PostgreSQL", "Railway", "TrueLayer"],
+        link: "https://arcasmartfinance.com",
+        github: "https://github.com/feifei1002/smart-finance-app",
     },
 
     {
         title: t("projectTitle2"),
         description: t("projectDesc2"),
-        image: "/projects/arca.png",
-        tags: ["Kotlin", "Kotlin Multiplatform", "Android", "Java", "PostgreSQL", "Railway", "TrueLayer"],
-        link: "https://arcasmartfinance.com",
-        github: "https://github.com/feifei1002/smart-finance-app",
+        image: "/projects/chatbot.png",
+        tags: ["JavaScript", "Python", "Nuxt 3", "TailwindCSS", "TypeScript", "Vue", "Qdrant", "Deepgram", "OpenAI", "TogetherAI", "AnthropicAI"],
+        link: "https://cu-chatbot.kavin.rocks",
+        github: "https://github.com/feifei1002/chatbot-intranet",
     },
 
     {
